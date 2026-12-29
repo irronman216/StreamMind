@@ -1,0 +1,12 @@
+# Base Mamba config (~130M params) for main training and benchmarks
+model:
+  arch: mamba
+  d_model: 768
+  n_layers: 24
+  d_state: 16
+  expand: 2
+  d_conv: 4
+  dt_rank: 48  # ceil(d_model / 16)
+  vocab_size: 50257  # GPT-2 BPE
+  tie_embeddings: true
+  fp32_ssm_params: true

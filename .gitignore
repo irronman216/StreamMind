@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Testing & linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# PyTorch / ML / Checkpoints / Logs
+*.pt
+*.pth
+*.safetensors
+*.bin
+checkpoints/
+wandb/
+mlruns/
+logs/
+*.nsys-rep
+*.ncu-rep
+
+# Data & large artifacts
+data/
+datasets/
+*.arrow
+*.parquet
+
+# Next.js / Frontend (web/)
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

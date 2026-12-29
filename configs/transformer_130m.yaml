@@ -1,0 +1,12 @@
+# Parameter-matched Llama-style Transformer baseline (~130M params)
+model:
+  arch: transformer
+  d_model: 768
+  n_layers: 12
+  n_heads: 12
+  head_dim: 64
+  mlp_hidden_dim: 2048  # SwiGLU
+  rope_theta: 10000.0
+  vocab_size: 50257  # GPT-2 BPE
+  tie_embeddings: true
+  use_sdpa: true

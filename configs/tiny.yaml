@@ -1,0 +1,12 @@
+# Tiny Mamba config (~10-20M params) for debugging, fast experiments, and ablations
+model:
+  arch: mamba
+  d_model: 256
+  n_layers: 6
+  d_state: 16
+  expand: 2
+  d_conv: 4
+  dt_rank: 16  # ceil(d_model / 16)
+  vocab_size: 50257  # GPT-2 BPE
+  tie_embeddings: true
+  fp32_ssm_params: true

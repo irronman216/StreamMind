@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streammind"
+version = "0.1.0"
+description = "A Mamba-style selective state space model with hand-written Triton GPU kernels"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.5",
+    "einops>=0.8",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "hypothesis>=6.100",
+    "ruff>=0.6",
+]
+train = [
+    "datasets>=3.0",
+    "tokenizers>=0.20",
+    "wandb>=0.18",
+]
+eval = [
+    "lm-eval>=0.4",
+]
+
+[tool.setuptools.packages.find]
+include = ["streammind*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

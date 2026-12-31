@@ -1,0 +1,11 @@
+# Ablation: Larger state size N=32 on Tiny
+model:
+  arch: mamba
+  d_model: 256
+  n_layers: 6
+  d_state: 32
+  expand: 2
+  d_conv: 4
+  dt_rank: 16
+  vocab_size: 50257
+  tie_embeddings: true

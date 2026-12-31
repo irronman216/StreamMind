@@ -29,6 +29,8 @@ class MambaConfig:
     vocab_size: int = 50257
     tie_embeddings: bool = True
     rms_norm_eps: float = 1e-5
+    selective: bool = True
+    use_conv: bool = True
 
     @classmethod
     def from_yaml(cls, path: str | Path) -> MambaConfig:
@@ -61,6 +63,8 @@ class MambaLM(nn.Module):
                     d_conv=config.d_conv,
                     dt_rank=config.dt_rank,
                     rms_norm_eps=config.rms_norm_eps,
+                    selective=config.selective,
+                    use_conv=config.use_conv,
                     scan_fn=scan_fn,
                 )
                 for _ in range(config.n_layers)

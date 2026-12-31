@@ -1,0 +1,13 @@
+# Ablation: Fixed (LTI) non-selective SSM on Tiny
+model:
+  arch: mamba
+  d_model: 256
+  n_layers: 6
+  d_state: 16
+  expand: 2
+  d_conv: 4
+  dt_rank: 16
+  vocab_size: 50257
+  tie_embeddings: true
+  selective: false
+  use_conv: true
